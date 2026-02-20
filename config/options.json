@@ -1,0 +1,159 @@
+[
+  {
+    "id": "help-support",
+    "name": "المساعدة والدعم الفني",
+    "description": "مشاكل السيرفر / مشاكل الرتب / استفسارات عامة / مشاكل البوت",
+    "type": "ticket",
+
+    "button": {
+      "emoji": "🛠️",
+      "label": "الدعم الفني",
+      "color": "blue"
+    },
+
+    "ticketAdmins": ["1390366060921749564"],
+    "readonlyAdmins": ["1390366060921749564"],
+    "allowCreationByBlacklistedUsers": false,
+    "questions": [],
+
+    "channel": {
+      "prefix": "support-",
+      "suffix": "user-name",
+      "category": "1473772571181711490",
+      "closedCategory": "",
+      "backupCategory": "",
+      "claimedCategory": [],
+      "topic": ""
+    },
+
+    "dmMessage": {
+      "enabled": false,
+      "text": "",
+      "embed": {
+        "enabled": false,
+        "title": "",
+        "description": "",
+        "customColor": "",
+        "image": "",
+        "thumbnail": "",
+        "fields": [],
+        "timestamp": false
+      }
+    },
+
+    "ticketMessage": {
+      "enabled": true,
+      "text": "",
+      "embed": {
+        "enabled": true,
+        "title": "تذكرة دعم فني",
+        "description": "اكتب مشكلتك بالتفصيل (وشو حاولت تعمل) وسيتم الرد عليك بأقرب وقت.",
+        "customColor": "#f8ba00",
+        "image": "",
+        "thumbnail": "",
+        "fields": [],
+        "timestamp": false
+      },
+      "ping": {
+        "@here": false,
+        "@everyone": false,
+        "custom": ["1390366060921749564"]
+      }
+    },
+
+    "autoclose": {
+      "enableInactiveHours": false,
+      "inactiveHours": 24,
+      "enableUserLeave": false,
+      "disableOnClaim": false
+    },
+    "autodelete": {
+      "enableInactiveDays": false,
+      "inactiveDays": 7,
+      "enableUserLeave": false,
+      "disableOnClaim": false
+    },
+    "cooldown": { "enabled": false, "cooldownMinutes": 10 },
+    "limits": { "enabled": false, "globalMaximum": 20, "userMaximum": 3 },
+    "slowMode": { "enabled": false, "slowModeSeconds": 0 }
+  },
+
+  {
+    "id": "shop-orders",
+    "name": "المتجر",
+    "description": "شراء / دفع / متابعة طلب / مشكلة بمنتج أو تسليم",
+    "type": "ticket",
+
+    "button": {
+      "emoji": "🛒",
+      "label": "تذكرة متجر",
+      "color": "green"
+    },
+
+    "ticketAdmins": ["1390366060921749564"],
+    "readonlyAdmins": ["1390366060921749564"],
+    "allowCreationByBlacklistedUsers": false,
+    "questions": [],
+
+    "channel": {
+      "prefix": "shop-",
+      "suffix": "user-name",
+      "category": "1473772571181711490",
+      "closedCategory": "",
+      "backupCategory": "",
+      "claimedCategory": [],
+      "topic": ""
+    },
+
+    "dmMessage": {
+      "enabled": false,
+      "text": "",
+      "embed": {
+        "enabled": false,
+        "title": "",
+        "description": "",
+        "customColor": "",
+        "image": "",
+        "thumbnail": "",
+        "fields": [],
+        "timestamp": false
+      }
+    },
+
+    "ticketMessage": {
+      "enabled": true,
+      "text": "",
+      "embed": {
+        "enabled": true,
+        "title": "تذكرة المتجر",
+        "description": "اكتب تفاصيل طلبك (المنتج/الرتبة) + وسيلة الدفع + أي إثبات (صورة/إيصال) إذا موجود.",
+        "customColor": "#f8ba00",
+        "image": "",
+        "thumbnail": "",
+        "fields": [],
+        "timestamp": false
+      },
+      "ping": {
+        "@here": false,
+        "@everyone": false,
+        "custom": ["1390366060921749564"]
+      }
+    },
+
+    "autoclose": {
+      "enableInactiveHours": false,
+      "inactiveHours": 24,
+      "enableUserLeave": false,
+      "disableOnClaim": false
+    },
+    "autodelete": {
+      "enableInactiveDays": false,
+      "inactiveDays": 7,
+      "enableUserLeave": false,
+      "disableOnClaim": false
+    },
+    "cooldown": { "enabled": false, "cooldownMinutes": 10 },
+    "limits": { "enabled": false, "globalMaximum": 20, "userMaximum": 3 },
+    "slowMode": { "enabled": false, "slowModeSeconds": 0 }
+  }
+]

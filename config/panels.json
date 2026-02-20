@@ -1,0 +1,35 @@
+[
+  {
+    "id": "main-panel",
+    "name": "Main Panel",
+
+    "dropdown": true,
+    "options": ["help-support", "shop-orders"],
+
+    "text": "",
+    "embed": {
+      "enabled": true,
+      "title": "🎟️ نظام التذاكر الرسمي",
+      "description": "اهلاً فيك 👋\n\n**قبل ما تفتح تذكرة، اقرأ التالي:**\n\n✅ **متى تفتح تذكرة؟**\n• إذا عندك مشكلة بالسيرفر أو البوت أو الرتب\n• إذا بدك مساعدة أو استفسار واضح\n• إذا عندك طلب شراء أو مشكلة بعملية دفع/تسليم\n\n⛔ **متى ما تفتح تذكرة؟**\n• للأسئلة العشوائية أو المزح\n• لمشاكل خارج السيرفر\n• لطلب شيء بدون تفاصيل\n\n📝 **قواعد مهمة داخل التذكرة:**\n1) اكتب مشكلتك بالتفصيل\n2) لا تكرر المنشن/السبام\n3) إذا عندك صور/إثباتات ارفقها\n4) احترام طاقم الدعم إلزامي\n\n⏱️ **وقت الرد:**\nعادة يتم الرد خلال وقت قصير حسب ضغط التذاكر.\n\n👇 **اختر القسم المناسب من القائمة بالأسفل لفتح تذكرة:**",
+      "customColor": "#f8ba00",
+      "url": "",
+      "image": "",
+      "thumbnail": "",
+      "footer": "يرجى اختيار القسم الصحيح لتسريع المساعدة ✅",
+      "fields": [],
+      "timestamp": false
+    },
+
+    "settings": {
+      "dropdownPlaceholder": "اختر قسم التذكرة هنا…",
+      "enableMaxTicketsWarningInText": false,
+      "enableMaxTicketsWarningInEmbed": true,
+
+      "describeOptionsLayout": "detailed",
+      "describeOptionsCustomTitle": "الأقسام المتاحة",
+      "describeOptionsInText": false,
+      "describeOptionsInEmbedFields": true,
+      "describeOptionsInEmbedDescription": false
+    }
+  }
+]

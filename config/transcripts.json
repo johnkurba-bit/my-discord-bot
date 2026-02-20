@@ -1,0 +1,55 @@
+{
+  "general": {
+    "enabled": true,
+
+    "enableChannel": true,
+    "enableCreatorDM": false,
+    "enableParticipantDM": false,
+    "enableActiveAdminDM": false,
+    "enableEveryAdminDM": false,
+
+    "channel": "1473773276676358144",
+    "mode": "text"
+  },
+  "embedSettings": {
+    "customColor": "#f8ba00",
+    "listAllParticipants": false,
+    "includeTicketStats": false
+  },
+  "textTranscriptStyle": {
+    "layout": "normal",
+    "includeStats": true,
+    "includeIds": false,
+    "includeEmbeds": true,
+    "includeFiles": true,
+    "includeBotMessages": true,
+
+    "fileMode": "channel-name",
+    "customFileName": ""
+  },
+  "htmlTranscriptStyle": {
+    "background": {
+      "enableCustomBackground": false,
+      "backgroundColor": "",
+      "backgroundImage": ""
+    },
+    "header": {
+      "enableCustomHeader": false,
+      "backgroundColor": "#202225",
+      "decoColor": "#f8ba00",
+      "textColor": "#ffffff"
+    },
+    "stats": {
+      "enableCustomStats": false,
+      "backgroundColor": "#202225",
+      "keyTextColor": "#737373",
+      "valueTextColor": "#ffffff",
+      "hideBackgroundColor": "#40444a",
+      "hideTextColor": "#ffffff"
+    },
+    "favicon": {
+      "enableCustomFavicon": false,
+      "imageUrl": "https://t.dj-dj.be/favicon.png"
+    }
+  }
+}
